@@ -45,7 +45,7 @@ This would be converted into a tree that looks like this:
 Each node is defined by three properties: A string value, a string-indexed list of children, and the original text its children were generated from.
 ### Value
 The content of the first line of the text used to generate the node. If the line contains a colon, the value is only the portion after it (with no leading space) while the portion before is used as the key of this node in the parent's list of children.
-## Children
+### Children
 All lines in the original text with an indent greater than the first one are transformed into child nodes, which are generated the same way as the parent node. The portion of the line before the colon is used as the key if there is any, otherwise the key is simply a blank string (`""`). Multiple child nodes can have the same key.
-## Original Text
+### Original Text
 In order to allow unobstructed access to values that span multiple lines and therefore nodes, the text used as a basis for all of its children is also stored. This way, the complete multiline value can simply be accessed from the parent node.
