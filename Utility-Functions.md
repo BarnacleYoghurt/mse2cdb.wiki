@@ -15,7 +15,7 @@ Builds and returns a value for the level column of the database from an actual l
 `aux.SymEscape(text, dict)`
 
 Returns `text` with all MSE tags (e.g `<sym-auto>...</sym-auto>`) replaced with their content.  
-Additionally, you can use the `dict` parameter to pass a table with custom replacements to the function. The keys of this table are regular expression describing the text you want to replace, while the values are the replacements themselves. For example, to replace `<sym-auto>*<\sym-auto>` with `●`, the table should contain `["<sym%-auto>%*</sym%-auto>"]="●"`.
+Additionally, you can use the `dict` parameter to pass a table with custom replacements to the function. The keys of this table are regular expressionS describing the text you want to replace, while the values are the replacements themselves. For example, to replace `<sym-auto>*<\sym-auto>` with `●`, the table should contain `["<sym%-auto>%*</sym%-auto>"]="●"`.
 ### ToLines
 `aux.ToLines(text)`
 
