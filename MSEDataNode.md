@@ -49,3 +49,10 @@ The content of the first line of the text used to generate the node. If the line
 All lines in the original text with an indent greater than the first one are transformed into child nodes, which are generated the same way as the parent node. The portion of the line before the colon is used as the key if there is any, otherwise the key is simply a blank string (`""`). Multiple child nodes can have the same key.
 ### Original Text
 In order to allow unobstructed access to values that span multiple lines and therefore nodes, the text used as a basis for all of its children is also stored. This way, the complete multiline value can simply be accessed from the parent node.
+### Functions
+To access the above properties, three functions are provided. All of them take a string key and return something from the first node with that key (keys are usually unique within individual cards, which is why the possibility of multiple child nodes with the same key is ignored here). The functions are:
+
+* `data:GetChildNode(key)`: Get an entire child node. Due to technical limitations, the return value of this function is currently overwritten with every call, meaning you can only store a node obtained this way until you get another.
+* `data:GetChildValue(key)`: Get the value of a child node.
+* `data:GetChildFullContent(key)`: Get the original text of a child node.
+
