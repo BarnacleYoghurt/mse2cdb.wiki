@@ -10,7 +10,7 @@ card:
 	has styling: false
 	notes: 
 	time created: 2018-07-28 08:20:30
-	time modified: 018-07-28 08:20:30
+	time modified: 2018-07-28 08:20:30
 	card type: effect monster
 	name: My monster
 	attribute: fire
