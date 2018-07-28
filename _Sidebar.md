@@ -1,6 +1,6 @@
 * Lua Components
-** [[YGOPro Constants]]
-** [[Utility Functions]]
-** [[Dictionary]]
-** [[Archetype Dictionary]]
-** [[Template Parser]]
+  * [[YGOPro Constants]]
+  * [[Utility Functions]]
+  * [[Dictionary]]
+  * [[Archetype Dictionary]]
+  * [[Template Parser]]
