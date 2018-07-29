@@ -20,6 +20,7 @@ Additionally, you can use the `dict` parameter to pass a table with custom repla
 `aux.ToLines(text)`
 
 Returns an array of lines in `text`.
-### aux.BuildCardDescription(type, ruleText, pendulumText, pendulumScale)
+### BuildCardDescription
+`aux.BuildCardDescription(type, ruleText, pendulumText, pendulumScale)`
 
 Generates a full card description string in the format used by YGOPro, including not only the effect/flavor text, but also Pendulum Scale and Pendulum Effect where applicable. The card type is passed in with the parameter `type` and used to decide whether or not the pendulum portions should be included.
