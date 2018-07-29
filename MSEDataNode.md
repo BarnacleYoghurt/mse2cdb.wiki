@@ -18,7 +18,6 @@ card:
 	name: My spell
 	attribute: spell
 	level: <sym-auto>^</sym-auto>
-	image: 
 	rule text:
 		oh wow
            	it has multiple lines
