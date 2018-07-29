@@ -6,7 +6,7 @@ Defines various helper functions that can be used by template scripts, mostly co
 ### AddSetCode
 `aux.AddSetCode(existing,new)`
 
-Merges a new archetype id into an existing setcode value. If `existing` already contains `new` or a parent archetype id, that id is replaced. Otherwise, `new` is added to `existing` as an additional archetype. The result of the merge can be found in the function's return value.
+Merges a new archetype id into an existing setcode value. If `existing` already contains `new` or a parent archetype id, that id is replaced. If `new` is the parent of an archetype id already contained in `existing`, it is ignored and the setcode remains unchanged. Otherwise, `new` is added to `existing` as an additional archetype. The result of the merge can be found in the function's return value.
 ### PendulumLevel
 `aux.PendulumLevel(level,lscale,rscale)`
 
