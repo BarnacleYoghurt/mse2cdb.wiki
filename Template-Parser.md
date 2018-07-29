@@ -20,3 +20,10 @@ This section lists each function used by the program with its expected return ty
 * `race`: unsigned integer
 * `attribute`: unsigned integer
 * `category`: long integer
+* `name`: string
+* `desc`: string
+* `str`: string array
+  * Used for columns str1-str16
+  * Array can contain less than 16 elements, the remaining ones are automatically assumed to be empty strings
+  * Any strings after the 16th one are simply ignored
+  * Strings must be in the correct (ascending) order inside the array, but the specific keys are irrelevant
