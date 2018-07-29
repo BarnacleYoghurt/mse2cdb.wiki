@@ -7,15 +7,15 @@ stylesheet: standard
 set info:
 	title: My Set
 card:
-	card type: effect monster
 	name: My monster
+	card type: effect monster
 	attribute: fire
 	rule text: something something
 	attack: 1000
 	defense: 1000
 card:
-	card type: spell card
 	name: My spell
+	card type: spell card
 	attribute: spell
 	level: <sym-auto>^</sym-auto>
 	rule text:
