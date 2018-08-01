@@ -1,4 +1,4 @@
-The MSE set data read by the program is converted to a tree structure consisting of nested MSEDataNodes. These nodes are also what is passed to the Lua functions that do the actual parsing.
+The MSE set data read by the program is converted to a tree structure consisting of nested MSEDataNodes, with each line becoming exactly one node. These nodes are also what is passed to the Lua functions that do the actual parsing.
 
 Consider the following (shortened) content of the MSE set file:
 ```
@@ -56,7 +56,7 @@ it has multiple lines
 ### Functions
 To access the above properties, three functions are provided. All of them take a string key and return something from the first node with that key (keys are usually unique within individual cards, which is why the possibility of multiple child nodes with the same key is ignored here). The functions are:
 
-* `data:GetChildNode(key)`: Get an entire child node. Due to technical limitations, the return value of this function is currently overwritten with every call, meaning you can only store a node obtained this way until you get another.
-* `data:GetChildValue(key)`: Get the value of a child node.
-* `data:GetChildFullContent(key)`: Get the original text of a child node.
+* `data:GetChildNode(key)`: Get an entire child node. Due to technical limitations, the return value of this function is currently overwritten with every call, meaning you can only store a node obtained this way until you get another. If the key does not match any children, this returns a node with no data or children.
+* `data:GetChildValue(key)`: Get the value of a child node. If the key does not match any children, this returns an empty string.
+* `data:GetChildFullContent(key)`: If the child node has a non-empty value, this does the same as GetChildValue. If it doesn't, it returns the original text of that child instead. Basically, use this if there's a chance the value you're looking for spans multiple lines. If the key does not match any children, this returns an empty string.
 
