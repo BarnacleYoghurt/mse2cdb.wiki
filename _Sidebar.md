@@ -6,7 +6,7 @@
   * [[Dictionary]]
   * [[Archetype Dictionary]]
   * [[Template Parser]]
-* Predefined Templates
+* [[Predefined Templates]]
   * [[series9]]
   * [[series10]]
   * [[ygopro-anime]]
