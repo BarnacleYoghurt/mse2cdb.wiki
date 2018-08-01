@@ -1,6 +1,6 @@
 * [[Home]]
 * [[MSEDataNode]]
-* Lua Components
+* [[Lua Components]]
   * [[YGOPro Constants]]
   * [[Utility Functions]]
   * [[Dictionary]]
