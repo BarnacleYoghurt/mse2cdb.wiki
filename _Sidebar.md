@@ -1,7 +1,12 @@
+* [[Home]]
+* [[MSEDataNode]]
 * Lua Components
   * [[YGOPro Constants]]
   * [[Utility Functions]]
   * [[Dictionary]]
   * [[Archetype Dictionary]]
   * [[Template Parser]]
-* [[MSEDataNode]]
+* Predefined Templates
+  * [[series9]]
+  * [[series10]]
+  * [[ygopro-anime]]
