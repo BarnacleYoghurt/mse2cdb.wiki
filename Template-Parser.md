@@ -1,4 +1,4 @@
-**Location:** `<template>.lua`
+**Location:** `lua/<template>.lua`
 
 Defines a function for each column in YGOPro's cdb tables. These functions, with the MSE data of a single card as their parameter, are called by the program to generate the values that are written in the corresponding columns for that card.  
 
