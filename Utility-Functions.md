@@ -1,4 +1,4 @@
-**Location:** `utility.lua`
+**Location:** `lua/utility.lua`
 
 Defines various helper functions that can be used by template scripts, mostly concerned with string manipulation and non-trivial calculations. Like in YGOPro, these functions can be accessed with `aux.<Function Name>`. To extend this, simply add your function to the Auxiliary table directly in this file.
 
